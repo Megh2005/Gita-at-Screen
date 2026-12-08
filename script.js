@@ -1,7 +1,7 @@
 async function fetchGitaVerse() {
   const chapter = document.getElementById("chapter").value;
   const verse = document.getElementById("verse").value;
-  const url = `https://bhagavadgitaapi.in/slok/${chapter}/${verse}`;
+  const url = `https://vedicscriptures.github.io/bhagavad-gita/${chapter}/${verse}/`;
 
   await fetch(url, {
     referrerPolicy: "unsafe-url",
